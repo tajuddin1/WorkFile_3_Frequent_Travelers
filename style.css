@@ -488,7 +488,9 @@ ul {
   .footer .subtitle {
     font-size: 15px;
   }
-
+.info .inner h2 {
+  font-size: 16px;
+}
   .hero-inner {
     font-size: 18px;
   }
