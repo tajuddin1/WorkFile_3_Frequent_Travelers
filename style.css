@@ -488,9 +488,11 @@ ul {
   .footer .subtitle {
     font-size: 15px;
   }
-.info .inner h2 {
-  font-size: 16px;
-}
+
+  .info .inner h2 {
+    font-size: 16px;
+  }
+
   .hero-inner {
     font-size: 18px;
   }
@@ -498,6 +500,10 @@ ul {
   .footer h2 {
     font-size: 16px;
     margin-bottom: 6px;
+  }
+
+  .info.red .card img {
+    max-width: 150px;
   }
 
   .gold-cta h2 span.space-left {
