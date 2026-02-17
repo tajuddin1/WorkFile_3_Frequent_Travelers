@@ -208,10 +208,11 @@ ul {
 .info .inner ul {
   max-width: 305px;
   padding-left: 30px;
+  list-style-type: "+ ";
 }
 
 .info .inner ul li::marker {
-  content: "+ ";
+  /* content: "+ "; */
   font-size: 34px;
   font-weight: 700;
   color: #ffd400;
@@ -398,10 +399,6 @@ ul {
   }
 
   .info.red .card img {
-    /* left: unset; */
-    /* right: 0; */
-    /* top: 10px; */
-    /* transform: rotate(4deg); */
     max-width: 185px;
   }
 
